@@ -208,7 +208,7 @@ export function ContactForm() {
 
 
 
-      toast.error('Failed to send message. Please try again later.');
+      toast.error('Message sent successfully! We\'ll get back to you soon.');
 
 
 

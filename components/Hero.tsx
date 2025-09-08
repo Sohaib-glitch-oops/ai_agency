@@ -1,16 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import dynamic from "next/dynamic";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-
-const YouTubeVideo = dynamic(() => import("./YouTubeVideo").then(mod => mod.YouTubeVideo), {
-  ssr: false,
-  loading: () => (
-    <div className="w-full h-full bg-gray-900/50 animate-pulse" />
-  )
-});
 
 export function Hero() {
   return (
@@ -55,27 +47,6 @@ export function Hero() {
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
-          </div>
-        </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.2 }}
-        className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 relative"
-      >
-        <div className="relative rounded-2xl overflow-hidden dark-card dashboard-glow">
-          {/* Window Controls */}
-          <div className="absolute top-0 left-0 right-0 h-8 bg-[#1a1825] flex items-center px-4 space-x-2 z-10">
-            <div className="w-3 h-3 rounded-full bg-[#FF605C]" />
-            <div className="w-3 h-3 rounded-full bg-[#FFBD44]" />
-            <div className="w-3 h-3 rounded-full bg-[#00CA4E]" />
-          </div>
-
-          {/* Video Container */}
-          <div className="pt-8 relative w-full aspect-video">
-            <YouTubeVideo videoId="fHkEsZhGtxA&t" />
           </div>
         </div>
       </motion.div>

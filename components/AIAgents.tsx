@@ -212,7 +212,7 @@ export function AIAgents() {
           </h3>
           <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <Link
-              href="/contact"
+              href="https://cal.com/sohaib-akram-5kmtgq/30min"
               className="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full font-semibold hover:shadow-lg transition-all duration-200 hover:scale-105"
             >
               Schedule a Free Consultation
